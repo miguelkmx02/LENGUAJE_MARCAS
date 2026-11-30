@@ -1,0 +1,29 @@
+/* ===== PÁGINA ===== */
+body {
+    background-color: black; /* Fondo negro */
+    color: white;            /* Texto blanco, si no se vería negro sobre negro */
+    max-width: 500px;        /* La página nunca pasa de 500px de ancho */
+    margin: 0 auto;          /* Centra la columna: 0 arriba/abajo, auto a los lados */
+    padding: 10px;           /* Espacio interior para que nada quede pegado al borde */
+    font-family: Arial, sans-serif; /* Letra limpia, sin serifa. Si Arial no existe, usa otra sans-serif */
+}
+
+/* ===== CONTENEDOR: grid de 3 columnas ===== */
+.container {
+    display: grid;                      /* Activa CSS Grid */
+    grid-template-columns: repeat(3, 1fr); /* 3 columnas iguales (= 1fr 1fr 1fr) */
+    gap: 10px;                          /* Hueco entre las portadas */
+}
+
+/* ===== PORTADAS ===== */
+.portada {
+    width: 100%;           /* Ocupa todo el ancho de su columna */
+    aspect-ratio: 2 / 3;   /* Proporción vertical: 2 de ancho por 3 de alto */
+    object-fit: cover;     /* La imagen llena el hueco sin deformarse */
+    border-radius: 8px;    /* Esquinas redondeadas */
+    background-color: #333; /* Gris de relleno mientras no hay imagen */
+}
+.titulo {
+    font-size: 22px;      /* Más pequeño que el h2 por defecto */
+    margin: 20px 0 10px;  /* Arriba 20px, a los lados 0 y abajo 10px */
+}
