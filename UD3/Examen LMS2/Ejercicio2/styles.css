@@ -7,6 +7,9 @@ body {
     padding: 10px;           /* Espacio interior para que nada quede pegado al borde */
     font-family: Arial, sans-serif; /* Letra limpia, sin serifa. Si Arial no existe, usa otra sans-serif */
 }
+h2{
+
+}
 
 /* ===== CONTENEDOR: grid de 3 columnas ===== */
 .container {
